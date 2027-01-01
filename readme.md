@@ -230,7 +230,7 @@ You can discover the properties of the data as:
 
 ```python
 import xarray
-from fastmeteo.grid import arco_era5_url_level_37
+from fastmeteo.source.arco_era5 import arco_era5_url_level_37
 
 ds = xarray.open_zarr(
     arco_era5_url_level_37, chunks=None, storage_options=dict(token="anon")
